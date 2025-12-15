@@ -1,0 +1,8 @@
+Sistema de Gestión de Libros
+Copyright 2024 Tu Nombre
+
+Este producto incluye software desarrollado por:
+- Express (https://expressjs.com/) - Copyright (c) 2024 OpenJS Foundation
+- Bootstrap (https://getbootstrap.com/) - Copyright (c) 2024 The Bootstrap Authors
+- SQLite (https://www.sqlite.org/) - Copyright (c) 2024 SQLite Consortium
+- bcryptjs (https://github.com/dcodeIO/bcrypt.js) - Copyright (c) 2024 Daniel Wirtz
